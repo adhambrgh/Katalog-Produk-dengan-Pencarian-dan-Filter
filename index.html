@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Produk</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Katalog Produk</h1>
+    <p class="sub">Cari, filter, dan urutkan produk favoritmu.</p>
+  </header>
+
+  <main>
+    <section class="kontrol" aria-label="Pencarian dan filter">
+      <div class="field">
+        <label for="cari">Cari produk</label>
+        <input id="cari" type="search" placeholder="Ketik nama produk..." autocomplete="off" />
+      </div>
+      <div class="field">
+        <label for="kategori">Kategori</label>
+        <select id="kategori">
+          <option value="semua">Semua</option>
+          <option value="fashion">Fashion</option>
+          <option value="olahraga">Olahraga</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="urut">Urutkan</label>
+        <select id="urut">
+          <option value="">Default</option>
+          <option value="murah">Harga termurah</option>
+          <option value="mahal">Harga termahal</option>
+          <option value="rating">Rating tertinggi</option>
+        </select>
+      </div>
+    </section>
+
+    <p id="jumlah" class="jumlah" aria-live="polite"></p>
+
+    <section id="grid" class="grid" aria-label="Daftar produk"></section>
+
+    <p id="kosong" class="kosong" hidden>
+      Tidak ada produk yang cocok. Coba ubah kata kunci atau filter kategori.
+    </p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
